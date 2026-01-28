@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Recruitment PT Atar Jaya Abadi</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- FORM CARD -->
+    <div class="card">
+      <div class="card-header"></div>
+
+      <h1>Open Recruitment<br>PT Atar Jaya Abadi</h1>
+      <p class="subtitle">
+        Silakan isi data terlebih dahulu.<br>
+        <span>* Wajib diisi</span>
+      </p>
+
+      <form>
+        <div class="field">
+          <label>Alamat Email *</label>
+          <input type="email" placeholder="Jawaban Anda" required>
+        </div>
+
+        <div class="field">
+          <label>Nama Lengkap *</label>
+          <input type="text" placeholder="Jawaban Anda" required>
+        </div>
+
+        <div class="field">
+          <label>Alamat Saat Ini *</label>
+          <input type="text" placeholder="Jawaban Anda" required>
+        </div>
+
+        
+        <div class="field">
+          <label>Pendidikan *</label>
+          <input type="text" placeholder="Jawaban Anda" required>
+        </div>
+
+        <div class="field">
+          <label>Pengalaman Kerja *</label>
+          <input type="text" placeholder="Jawaban Anda" required>
+        </div>
+
+        <!-- POSISI -->
+        <div class="field">
+          <label>Posisi yang Dilamar *</label>
+          <select required>
+            <option value="" disabled selected>Pilih posisi</option>
+            <option>Technician Electrical</option>
+            <option>Electrical Engineer</option>
+            <option>Software Engineer</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Curriculum Vitae (PDF/DOC/DOCX) *</label>
+          <input type="file" accept=".pdf,.doc,.docx" required>
+        </div>
+
+        <button type="submit">Kirim</button>
+      </form>
+    </div>
+
+    <!-- CONTACT PERSON -->
+    <div class="contact">
+      <h2>Contact Person</h2>
+      <p><strong>PT Atar Jaya Abadi</strong></p>
+      <p>
+        📞 WhatsApp:<br>
+        <a href="https://wa.me/6282299148665">0822-9914-8665</a>
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
